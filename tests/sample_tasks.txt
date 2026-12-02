@@ -1,0 +1,2 @@
+1|false|45|CS101|Review pointers and memory layout
+2|true|60|MATH201|Practice matrix eigenvalues
