@@ -18,6 +18,7 @@ public class Main {
                     Task task = new Task(store.nextId(tasks), title, course, minutes, false);
                     tasks.add(task);
                     store.save(tasks);
+                    System.out.println("Added: " + task);
                 }
                 case "list" -> {
                     boolean onlyTodo = args.length >= 2 && args[1].equals("--todo");
@@ -47,5 +48,4 @@ public class Main {
     }
     private static void printUsage() {
         System.out.println("Commands: add <course> <minutes> <title> | list [--todo] | done <id> | summary");
-    }
 }
