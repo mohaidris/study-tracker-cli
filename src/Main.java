@@ -48,4 +48,6 @@ public class Main {
     }
     private static void printUsage() {
         System.out.println("Commands: add <course> <minutes> <title> | list [--todo] | done <id> | summary");
+    }
 }
+
